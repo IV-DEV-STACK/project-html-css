@@ -1,6 +1,6 @@
 :root {
-  --orange: #e97832;
-  --orange-dark: #c95b21;
+  --orange: #c2521a;
+  --orange-dark: #a74417;
   --navy: #18364a;
   --cream: #fff8ef;
   --white: #ffffff;
@@ -251,6 +251,7 @@ a {
 
 .service-grid {
   align-items: stretch;
+  padding-top: 16px;
 }
 
 .service-card {
@@ -421,7 +422,8 @@ a {
 .form-group input:focus,
 .form-group textarea:focus {
   border-color: var(--orange);
-  outline: 3px solid rgba(233, 120, 50, 0.18);
+  outline: 3px solid var(--orange-dark);
+  outline-offset: 2px;
 }
 
 footer {
